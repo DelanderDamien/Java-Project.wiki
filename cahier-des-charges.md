@@ -1,4 +1,5 @@
-Cahier de charges :
+Cahier de charges 
+
 Notre projet consiste à programmer un jeu de bataille aérienne sous le même principe qu’un jeu de bataille navale, sous un mode de jeu aléatoire et multi-joueurs.
 Nous nous sommes organisés de tel :
 
